@@ -19,11 +19,11 @@ Tunnel handles communication between edge servers. It is a server to server comm
 
 # Diagram
                |----|----|----|              |----|----|----|              
-Clients ------ |. G |. C |. T |              |. T |. C |. G |             
-               |. A |. L |. U |============= |. U |. L |. A |
+Client1 ------ |. G |. C |. T |              |. T |. C |. G |             
+               |. A |. L |. U |==============|. U |. L |. A |
                |. T |. U |. N |              |. N |. U |. T |
-               |. E |. S |. N |              |. N |. S |. E |
-               |. W |. T |. E |              |. E |. T |. W |
+               |. E |. S |. N |              |. N |. S |. E |------- Client3
+               |. W |. T |. E |              |. E |. T |. W |------- Client2
                |. A |. E |. L |              |. L |. E |. A |
                |. Y |. R |    |              |.   |. R |. Y |
                |----|----|----|              |----|----|----|
